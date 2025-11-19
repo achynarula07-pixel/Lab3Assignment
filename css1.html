@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Assignment Layout</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #e04a2b;
+  margin-top: 40px;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.feature-box {
+  text-align: center;
+  max-width: 150px;
+}
+
+.feature-box img {
+  width: 70px;
+  margin-bottom: 10px;
+}
+
+.feature-box h4 {
+  font-weight: bold;
+  margin: 6px 0;
+}
+
+.guests-section {
+  margin-top: 40px;
+}
+
+.guests-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  justify-items: center;
+  padding: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.guest-card {
+  background: white;
+  padding: 25px;
+  width: 260px;
+  border-radius: 10px;
+  box-shadow: 0px 5px 18px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.guest-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.guest-card h3 {
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.guest-card p {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.guest-card button {
+  background: #b46b60;
+  color: white;
+  padding: 7px 18px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.buy-section h2 {
+  margin-top: 60px;
+}
+
+.buy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.album-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.album-card h4 {
+  margin: 10px 0 4px;
+  font-weight: bold;
+}
+
+.album-card p {
+  color: #555;
+  font-size: 14px;
+  margin: 0;
+}
+</style>
+
+</head>
+<body>
+
+<!-- TITLE -->
+<h2>Get ready for seamless online music</h2>
+
+
+<div class="features">
+  <div class="feature-box">
+    <img src="https://cdn-icons-png.flaticon.com/512/0/532.png">
+    <h4>Offline mode</h4>
+    <p>Save and listen anywhere.</p>
+  </div>
+
+  <div class="feature-box">
+    <img src="https://cdn-icons-png.flaticon.com/512/727/727240.png">
+    <h4>High quality audio.</h4>
+    <p>Enjoy the full range of sound.</p>
+  </div>
+
+  <div class="feature-box">
+    <img src="https://cdn-icons-png.flaticon.com/512/1828/1828665.png">
+    <h4>No ads.</h4>
+    <p>Enjoy nonstop music.</p>
+  </div>
+
+  <div class="feature-box">
+    <img src="https://cdn-icons-png.flaticon.com/512/727/727240.png">
+    <h4>Unlimited skips.</h4>
+    <p>Just tap skip.</p>
+  </div>
+</div>
+
+
+<h2>Featured Guests</h2>
+
+<div class="guests-section">
+  <div class="guests-grid">
+
+    <div class="guest-card">
+      <img src="https://i.pravatar.cc/150?img=32">
+      <h3>Megan Smith</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+      <button>Register</button>
+    </div>
+
+    <div class="guest-card">
+      <img src="https://i.pravatar.cc/150?img=47">
+      <h3>Brooke Kagle</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+      <button>Register</button>
+    </div>
+
+    <div class="guest-card">
+      <img src="https://i.pravatar.cc/150?img=12">
+      <h3>Philip Martin</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+      <button>Register</button>
+    </div>
+
+  </div>
+</div>
+
+
+<h2 class="buy-section">BUY WHAT’S NEW</h2>
+
+<div class="buy-grid">
+
+  <div class="album-card">
+    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4">
+    <h4>Garage Band</h4>
+    <p>Radio Station</p>
+  </div>
+
+  <div class="album-card">
+    <img src="https://images.unsplash.com/photo-1581276879432-15a19d654956">
+    <h4>Garage Band</h4>
+    <p>Radio Station</p>
+  </div>
+
+  <div class="album-card">
+    <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e">
+    <h4>Garage Band</h4>
+    <p>Radio Station</p>
+  </div>
+
+  <div class="album-card">
+    <img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0">
+    <h4>Garage Band</h4>
+    <p>Radio Station</p>
+  </div>
+
+  <div class="album-card">
+    <img src="https://images.unsplash.com/photo-1581276879432-15a19d654956">
+    <h4>Garage Band</h4>
+    <p>Radio Station</p>
+  </div>
+
+</div>
+
+</body>
+</html>
